@@ -1,0 +1,8 @@
+# Data processing
+pandas
+
+# Kafka communication
+kafka-python
+
+# Synthetic data generation
+Faker
